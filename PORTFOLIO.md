@@ -48,9 +48,6 @@ slides:
   - src: "/images/mazebreak-wiki-03.png"
     alt_en: "MazeBreak GDD Wiki slide 3"
     alt_es: "MazeBreak GDD Wiki diapositiva 3"
-  - src: "/images/mazebreak-wiki-04.png"
-    alt_en: "MazeBreak GDD Wiki slide 4"
-    alt_es: "MazeBreak GDD Wiki diapositiva 4"
   - src: "/images/mazebreak-wiki-05.png"
     alt_en: "MazeBreak GDD Wiki slide 5"
     alt_es: "MazeBreak GDD Wiki diapositiva 5"
@@ -157,7 +154,7 @@ The MazeBreak GDD Wiki addresses each friction point with targeted design decisi
 
 ## Video Walkthrough
 
-[MazeBreak: Taming the GDD](/video/MazeBreak__Taming_the_GDD.mp4) — A full walkthrough of the documentation engine, demonstrating search, navigation, theming, and PDF export.
+[MazeBreak: Taming the GDD](https://cdn.cushlabs.ai/mazebreak-wiki/video/MazeBreak__Taming_the_GDD.mp4) — A full walkthrough of the documentation engine, demonstrating search, navigation, theming, and PDF export.
 
 ## Screenshots
 
@@ -169,9 +166,6 @@ _The Problem — Unreadable monoliths, scattered threads, and days wasted huntin
 
 ![Order from Chaos](/images/mazebreak-wiki-03.png)
 _The Workflow — Markdown native content, Git push, instant deploy. Single source of truth._
-
-![Documentation Engine Cover](/images/mazebreak-wiki-04.png)
-_MazeBreak GDD Wiki — Purpose-built documentation for game development teams._
 
 ![Smart Engineering Decisions](/images/mazebreak-wiki-05.png)
 _Architecture — Vite eager imports, Fuse.js client-side search, React Router, and browser-native print._
